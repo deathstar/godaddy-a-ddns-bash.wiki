@@ -1,0 +1,1 @@
+The formatting on Github messes up the bash script, please click [here](https://techmasterdesign.com/forum/viewtopic.php?f=2&t=955) for detailed instructions with images.
